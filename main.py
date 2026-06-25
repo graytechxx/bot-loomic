@@ -6,10 +6,13 @@ import asyncio
 import re
 import json
 import os
+from dotenv import load_dotenv
 import ssl
+
+load_dotenv()
 from datetime import datetime
 
-TOKEN = "MTQ3MTc3MzYyMjEyNDE1MDgxNg.GuHMf3.BsHKfKKuzleSm3LZ6JS49H16TV0JNOhkMeNLYw"
+TOKEN = os.getenv("BOT_TOKEN")
 OWNER_ID = 1244304123034075307
 ID_CHANNEL_REPORT = 1428264099061563442
 
